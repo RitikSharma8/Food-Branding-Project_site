@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <script src="https://kit.fontawesome.com/107f3131f5.js" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>    <title>Food Paradise</title>
+</head>
+
+<body>
+
+    <nav id="nav_style"class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="#">Food Paradise</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse  w-100" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+    </nav>
+      
+
+    <header class="header_main">
+
+        <div class="left">
+            <img src="https://cdn.vox-cdn.com/thumbor/8hZcUxUOBb4GV1JiDsz1USpT29w=/385x352:1561x1061/1200x800/filters:focal(831x620:1137x926)/cdn.vox-cdn.com/uploads/chorus_image/image/70609268/Burger_King_Plant_based_Double_Cheeezeburger.0.jpg"" alt="" srcset="">
+        </div>
+        <div class="right">
+            <h2 class="head-title">Food Paradise</h2>
+            <h3 class="head-sub">Order food online</h3><br>
+            <button class="head-btn"><a href="#cart">Check Out</a></button>
+
+        </div>
+    </header>
+
+
+
+    <div class="wrap-control">
+        <div class="wrap-main">
+
+            <div id="cart"class="container">
+
+                <div class="food-title-cont">
+                    <h2 id="main-title">Food Paradise</h2>
+
+
+                    <div class="cart">
+                        <h4 id="total-items">Total Items <i class="fa-solid fa-cart-shopping"></i></h4>
+                        <h4 id="price_show">Price <i class="fa-solid fa-tags"></i></h4>
+                    </div>
+
+                </div>
+
+                <div class="food-wrap">
+
+
+                    <div class="food-items">
+                        <label for="food-items">Burger <i class="fa-solid fa-spoon"></i></label>
+                        <img src="./images/burger.png" alt="" srcset="">
+
+                        <div class="item-price">
+                            <h4  >Price : 100₹</h4>
+                            <span><s>150</s></span>
+                        </div>
+
+                        <div class="item-des">
+                            <p>A burger is a popular sandwich consisting of a grilled or fried patty made of ground beef
+                                or other meat, usually served on a bun.
+                                It is often topped with cheese, lettuce, tomato, onion, pickles, and condiments like
+                                ketchup, mustard, and mayo.</p>
+                        </div>
+                        <button data-price="10.5"class="cart-btn">Add to Cart</button>
+
+
+                    </div>
+
+
+                    <div class="food-items">
+                        <label for="food-items">Fries <i class="fa-solid fa-spoon"></i></label>
+
+                        <img src="./images/fries.png" alt="" srcset="">
+                        <div class="item-price">
+                            <h4 id="price-tag" >Price : 100₹</h4>
+                            <span><s>150</s></span>
+                        </div>
+
+                        <div class="item-des">
+                            <p>A burger is a popular sandwich consisting of a grilled or fried patty made of ground beef
+                                or other meat, usually served on a bun.
+                                It is often topped with cheese, lettuce, tomato, onion, pickles, and condiments like
+                                ketchup, mustard, and mayo.</p>
+                        </div>
+                        <button data-price="10.5"class="cart-btn">Add to Cart</button>
+
+
+                    </div>
+
+
+                    <div class="food-items">
+                        <label for="food-items">Cold Drink <i class="fa-solid fa-spoon"></i></label>
+
+                        <img src="./images/cold-drink.png" alt="" srcset="">
+                        <div class="item-price">
+                            <h4 id="price-tag" >Price : 100₹</h4>
+                            <span><s>150</s></span>
+                        </div>
+
+                        <div class="item-des">
+                            <p>A burger is a popular sandwich consisting of a grilled or fried patty made of ground beef
+                                or other meat, usually served on a bun.
+                                It is often topped with cheese, lettuce, tomato, onion, pickles, and condiments like
+                                ketchup, mustard, and mayo.</p>
+                        </div>
+
+                        <button class="cart-btn"data-price="10.5">Add to Cart</button>
+
+                    </div>
+
+                    <div class="food-items">
+                        <label for="food-items">Fries <i class="fa-solid fa-spoon"></i></label>
+
+                        <img src="./images/fries.png" alt="" srcset="">
+                        <div class="item-price">
+                            <h4 id="price-tag" >Price : 100₹</h4>
+                            <span><s>150</s></span>
+                        </div>
+
+                        <div class="item-des">
+                            <p>A burger is a popular sandwich consisting of a grilled or fried patty made of ground beef
+                                or other meat, usually served on a bun.
+                                It is often topped with cheese, lettuce, tomato, onion, pickles, and condiments like
+                                ketchup, mustard, and mayo.</p>
+                        </div>
+
+                        <button data-price="10.5"class="cart-btn">Add to Cart</button>
+
+
+                    </div>
+
+                    <div class="food-items">
+                        <label for="food-items">Cold Drink <i class="fa-solid fa-spoon"></i></label>
+                        <img src="./images/cold-drink.png" alt="" srcset="">
+                        <div class="item-price">
+                            <h4 id="price-tag">Price : 100₹</h4>
+                            <span><s>150</s></span>
+                        </div>
+
+                        <div class="item-des">
+                            <p>A burger is a popular sandwich consisting of a grilled or fried patty made of ground beef
+                                or other meat, usually served on a bun.
+                                It is often topped with cheese, lettuce, tomato, onion, pickles, and condiments like
+                                ketchup, mustard, and mayo.</p>
+                        </div>
+
+                        <button data-price="10.5"class="cart-btn">Add to Cart</button>
+
+
+
+                    </div>
+
+
+                    <div class="food-items">
+                        <label for="food-items">Burger <i class="fa-solid fa-spoon"></i></label>
+                        <img src="./images/burger.png" alt="" srcset="">
+                        <div class="item-price">
+                            <h4 id="price-tag">Price : 100₹</h4>
+                            <span><s>150</s></span>
+                        </div>
+
+
+                        <div class="item-des">
+                            <p>A burger is a popular sandwich consisting of a grilled or fried patty made of ground beef
+                                or other meat, usually served on a bun.
+                                It is often topped with cheese, lettuce, tomato, onion, pickles, and condiments like
+                                ketchup, mustard, and mayo.</p>
+                        </div>
+
+                        <button data-price="10.5"class="cart-btn">Add to Cart</button>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+            </div>
+
+
+        </div>
+    </div>
+
+
+    
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
